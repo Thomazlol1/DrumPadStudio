@@ -1,0 +1,24 @@
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+.cache*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# VS Code
+.vscode/
+! .vscode/settings.json
+! .vscode/tasks.json
+! .vscode/launch.json
+
+# Cache local do app
+bpm_cache.json
