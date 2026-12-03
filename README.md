@@ -4,4 +4,4 @@ Minimalist all-black desktop tool for drummers that tracks Spotify playback and 
 
 Credits
 
-BPM lookup powered by [GetSongBPM.](https://getsongbpm.com/)
+BPM and musical key data provided by GetSongBPM (https://getsongbpm.com)
